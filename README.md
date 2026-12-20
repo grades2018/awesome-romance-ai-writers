@@ -96,6 +96,7 @@ General-purpose models romance writers use for brainstorming tropes, dialogue pa
 - [Claude](https://www.anthropic.com/claude) - Long-context AI assistant strong at chapter feedback and rewriting.
 - [ChatGPT](https://openai.com/chatgpt/overview) - General AI chatbot for brainstorming, blurbs, and scene variants.
 - [Google Gemini](https://gemini.google.com/) - Multimodal assistant for research, outlines, and drafting support.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Related Lists
 
