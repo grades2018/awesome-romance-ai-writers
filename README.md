@@ -87,6 +87,7 @@ Reference and wiki-style tools for series bibles, cast sheets, and setting conti
 
 - [World Anvil](https://www.worldanvil.com/) - Worldbuilding wiki for settings, timelines, and character encyclopedias.
 - [LegendKeeper](https://www.legendkeeper.com/) - Visual wiki/map notebook for series bibles and location lore.
+- [Quarry](https://thestoryshack.com/writer/) - Map relationships between recurring characters and link their profiles to story notes.
 - [RelationCanvas](https://relationcanvas.com/) - Free browser tool for character relationship charts with a separate label for each direction.
 
 ## General AI Assistants
